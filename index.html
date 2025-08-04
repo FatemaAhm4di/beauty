@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <!-- Bootstrap 5 CSS via CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <!-- animate -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <!-- google font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- title icon -->
+    <link rel="icon" type="image/href" href="https://img.icons8.com/?size=100&id=jwtEAP07ZQZB&format=png&color=000000" />
+
+    <!--  CSS file  -->
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Nivea</title>
+
+    <script src="index.js"></script>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg glass-navbar fixed-top shadow-sm py-0">
+        <div class="container-fluid">
+            <!-- brand -->
+            <a class="navbar-brand text-white  fw-bold fs-3 ms-2 brand-name" href="#">NIVEA</a>
+
+            <!-- toggler -->
+            <button class="navbar-toggler me-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+            <!-- navbar content -->
+            <div class="collapse navbar-collapse " id="navbarNavDropdown">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 text-center text-lg-start">
+                    <li class="nav-item mx-2">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item dropdown mx-2">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            Our Products
+          </a>
+                        <ul class="dropdown-menu text-center text-lg-start">
+                            <li><a class="dropdown-item" href="#prodacts">Products</a></li>
+                            <li><a class="dropdown-item" href="#">Cosmetics</a></li>
+                            <li><a class="dropdown-item" href="#">Toiletries</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link" href="#">Customer</a>
+                    </li>
+
+                    <!-- search for mobile -->
+                    <li class="nav-item w-100 d-lg-none mt-3">
+                        <form class="d-flex justify-content-center">
+                            <div class="input-group w-75">
+                                <input type="text" class="form-control" placeholder="Search...">
+                                <button class="btn btn-outline-light" type="submit">
+                <i class="fa fa-search"></i>
+              </button>
+                            </div>
+                        </form>
+                    </li>
+
+                    <!-- login for mobile -->
+                    <li class="nav-item d-lg-none mt-3">
+                        <div class="text-center">
+                            <button class="btn btn-outline-light pb-2" data-bs-toggle="modal" data-bs-target="#authModal">
+              <h5 class="log text-light btn-outline-light mb-0">Login</h5>
+            </button>
+                        </div>
+                    </li>
+                </ul>
+
+                <!-- search for desktop -->
+                <form class="d-none d-lg-flex ms-auto me-3">
+                    <div class="input-group">
+                        <input type="text" class="form-control" placeholder="Search...">
+                        <button class="btn btn-outline-light" type="submit">
+            <i class="fa fa-search"></i>
+          </button>
+                    </div>
+                </form>
+
+                <!-- login for desktop -->
+                <div class="d-none d-lg-block me-3">
+                    <button class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#authModal">
+          Login
+        </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- banner -->
+    <div class="banner container-fluid py-5">
+        <div class="row">
+            <div class="col-md-6 col-lg-8 py-5 banner-text">
+                <h1 class="titr display-3 text-white"><span class="display-2">Nivea</span> Glow up with the best, cosmetics & care!</h1>
+                <h4 class="display-4 my-5 text-light">Nivea hits different.</h4>
+                <div class="banner-buttons">
+                    <a id="mtn" class="btn btn-light btn-lg" href="#contact">Shop now</a>
+                    <a id="text" class="btn btn-outline-light btn-lg" href="#blog">Blog</a>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 banner-image">
+                <img src="nivea.png" alt="image" class="img img-fluid py-5">
+            </div>
+        </div>
+    </div>
+
+
+    <!-- home -->
+
+    <section id="home" class="bg-light py-5">
+        <div class="container">
+            <div class="text-center">
+                <h1 class="ttr text-center fa-3x">Your Trust, Our Pride!</h1>
+                <p class="ttr text-center text-muted my-5">Thank's for making us part of your beauty routine!</p>
+            </div>
+            <div class="row my-5">
+                <div class="col-lg-4 d-flex flex-column align-items-center" data-animate="from-left">
+                    <i class="fas fa-award fa-10x"></i>
+                    <h1 class="ttr text-primary">Premium Badge</h1>
+                    <p class="ttr text-muted text-center mt-2">A mark of trusted quality and top performance, products that stand above the rest.</p>
+                </div>
+                <div class="col-lg-4 d-flex flex-column align-items-center" data-animate="from-bottom">
+                    <i class="fas fa-leaf fa-10x"></i>
+                    <h1 class="ttr text-primary">100% Natural</h1>
+                    <p class="ttr text-muted text-center mt-2">Made only with natural ingredients, No chemicals, no artificial stuff just pure care.</p>
+                </div>
+                <div class="col-lg-4 d-flex flex-column align-items-center" data-animate="from-right">
+                    <i class="fas fa-heartbeat fa-10x"></i>
+                    <h1 class="ttr text-primary">Health-Guaranteed</h1>
+                    <p class="ttr text-muted text-center mt-2">Created to support your health, inside and out, Safe, Clean, and body-friendly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- prodacts -->
+    <section id="prodacts" class="py-5">
+        <div class="container">
+            <div class="text-center">
+                <h1 class="ttr text-center fa-3x mb-3">Our products are a true reflection of quality!</h1>
+                <p class="ttr text-center text-muted mb-5">Crafted with care, tested for excellence, trusted by you!</p>
+            </div>
+            <div class="row my-5">
+                <div class="col-lg-4 mt-lg-5 p-4 product-card" data-animate="from-bottom">
+                    <img src="narm.jfif" alt="Conditioner" class="img-fluid img-fixed rounded shadow mb-3">
+                    <h2 class="ttr my-3 text-center">Conditioner</h2>
+                    <p class="ttr text-center text-muted">Deeply hydrates and softens your skin for a smooth, healthy feel.</p>
+                    <div class="d-flex justify-content-center gap-3 mb-3">
+                        <div><i class="fas fa-leaf text-success"></i> Natural</div>
+                        <div><i class="fas fa-check-circle text-primary"></i> Hypoallergenic</div>
+                    </div>
+                    <a href="#" class="btn btn-primary d-block mx-auto">More Details</a>
+                </div>
+                <div class="col-lg-4 p-4 product-card" data-animate="from-bottom">
+                    <img src="pakege.jfif" alt="Package" class="img-fluid img-fixed rounded shadow mb-3">
+                    <h2 class="ttr my-3 text-center">Package</h2>
+                    <p class="ttr text-center text-muted">A perfect bundle of essentials for complete daily care.</p>
+                    <div class="d-flex justify-content-center gap-3 mb-3">
+                        <div><i class="fas fa-box-open text-warning"></i> Eco-friendly</div>
+                        <div><i class="fas fa-heart text-danger"></i> Loved by users</div>
+                    </div>
+                    <a href="#" class="btn btn-primary d-block mx-auto">More Details</a>
+                </div>
+                <div class="col-lg-4 mt-lg-5 p-4 product-card" data-animate="from-bottom">
+                    <img src="sabon.jfif" alt="Soap" class="img-fluid img-fixed rounded shadow mb-3">
+                    <h2 class="ttr my-3 text-center">Soap</h2>
+                    <p class="ttr text-center text-muted">Gentle cleansing with natural ingredients your skin will love.</p>
+                    <div class="d-flex justify-content-center gap-3 mb-3">
+                        <div><i class="fas fa-leaf text-success"></i> Natural</div>
+                        <div><i class="fas fa-allergies text-secondary"></i> Allergy Friendly</div>
+                    </div>
+                    <a href="#" class="btn btn-primary d-block mx-auto">More Details</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- blog -->
+
+    <section id="blog" class="p-5 ">
+        <div class="container-fluid ">
+            <h1 class="ttr text-center mb-5 ">Recent Blog Articles</h1>
+            <div class="row justify-content-center ">
+                <div class="col-lg-3 col-md-6 mb-5 px-3 rounded-3 ">
+                    <div class="card shadow rounded-4 ">
+                        <img src="p1.jfif " alt=" " class="card-img-top img-fluid img-fixed rounded shadow ">
+                        <div class="card-body ">
+                            <div class="card-title ">
+                                <h3 class="ttr ">Moisturizer Test</h3>
+                            </div>
+                            <div class="subtitle my-4 ">
+                                <p>We tried new Moisturizer so you get real results.</p>
+                            </div>
+                            <div class="text-right shadow rounded-3 ">
+                                <a href="# "><i class="fab fa-facebook text-primary m-1 fa-2x "></i></a>
+                                <a href="# "><i class="fab fa-twitter text-info m-1 fa-2x "></i></a>
+                                <a href="# "><i class="fab fa-youtube text-danger-emphasis m-1 fa-2x "></i></a>
+                                <a href="# "><i class="fab fa-instagram text-danger m-1 fa-2x "></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-5 px-3 rounded-3 ">
+                    <div class="card shadow rounded-4 ">
+                        <img src="p2.jfif " alt=" " class="card-img-top img-fluid img-fixed rounded shadow ">
+                        <div class="card-body ">
+                            <div class="card-title ">
+                                <h3 class="ttr ">Natural Soab Review</h3>
+                            </div>
+                            <div class="subtitle my-4 ">
+                                <p>We tested natural soabs to see whic really work.</p>
+                            </div>
+                            <div class="text-right shadow rounded-3 ">
+                                <a href="# "><i class="fab fa-facebook text-primary m-1 fa-2x "></i></a>
+                                <a href="# "><i class="fab fa-twitter text-info m-1 fa-2x "></i></a>
+                                <a href="# "><i class="fab fa-youtube text-danger-emphasis m-1 fa-2x "></i></a>
+                                <a href="# "><i class="fab fa-instagram text-danger m-1 fa-2x "></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-5 px-3 rounded-3 ">
+                    <div class="card shadow rounded-4 ">
+                        <img src="p3.jfif " alt=" " class="card-img-top img-fluid img-fixed rounded shadow ">
+                        <div class="card-body ">
+                            <div class="card-title ">
+                                <h3 class="ttr ">Viral Shampoo Review</h3>
+                            </div>
+                            <div class="subtitle my-4 ">
+                                <p>Honest review of the most talked about shampoos.</p>
+                            </div>
+                            <div class="text-right shadow rounded-3 ">
+                                <a href="# "><i class="fab fa-facebook text-primary m-1 fa-2x "></i></a>
+                                <a href="# "><i class="fab fa-twitter text-info m-1 fa-2x "></i></a>
+                                <a href="# "><i class="fab fa-youtube text-danger-emphasis m-1 fa-2x "></i></a>
+                                <a href="# "><i class="fab fa-instagram text-danger m-1 fa-2x "></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-5 px-3 rounded-3 ">
+                    <div class="card shadow rounded-4 ">
+                        <img src="p4.jfif " alt=" " class="card-img-top img-fluid img-fixed rounded shadow ">
+                        <div class="card-body ">
+                            <div class="card-title ">
+                                <h3 class="ttr ">Top Founctions Tested</h3>
+                            </div>
+                            <div class="subtitle my-4 ">
+                                <p>Find your perfect founction with our quick test.</p>
+                            </div>
+                            <div class="text-right shadow rounded-3 ">
+                                <a href="# "><i class="fab fa-facebook text-primary m-1 fa-2x "></i></a>
+                                <a href="# "><i class="fab fa-twitter text-info m-1 fa-2x "></i></a>
+                                <a href="# "><i class="fab fa-youtube text-danger-emphasis m-1 fa-2x "></i></a>
+                                <a href="# "><i class="fab fa-instagram text-danger m-1 fa-2x "></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- costumer -->
+    <section class="py-5 bg-light" id="testimonials">
+        <div class="container ">
+            <h2 class="text-center mb-5 ttr ">What Our Customers Say</h2>
+            <div class="testimonial-container position-relative text-center ">
+
+                <div class="testimonial-slide active ">
+                    <img src="https://i.pravatar.cc/100?img=5 " class="rounded-circle mb-3 " alt="Customer ">
+                    <p class="lead ">"Awesome product! I’ve been using it daily! "</p>
+                    <div class="text-warning mb-2 ">
+                        ★★★★★
+                    </div>
+                    <h5>Sara J.</h5>
+                </div>
+
+                <div class="testimonial-slide ">
+                    <img src="https://i.pravatar.cc/100?img=10 " class="rounded-circle mb-3 " alt="Customer ">
+                    <p class="lead ">"Clean, safe and gentle. Highly recommended! "</p>
+                    <div class="text-warning mb-2 ">
+                        ★★★★☆
+                    </div>
+                    <h5>Mike D.</h5>
+                </div>
+
+                <div class="testimonial-slide ">
+                    <img src="https://i.pravatar.cc/100?img=15 " class="rounded-circle mb-3 " alt="Customer ">
+                    <p class="lead ">"Smells great, and works even better! "</p>
+                    <div class="text-warning mb-2 ">
+                        ★★★★★
+                    </div>
+                    <h5>Ariana K.</h5>
+                </div>
+
+                <div class="testimonial-slide ">
+                    <img src="https://i.pravatar.cc/100?img=20 " class="rounded-circle mb-3 " alt="Customer ">
+                    <p class="lead ">"Simple and effective, love the packaging too. "</p>
+                    <div class="text-warning mb-2 ">
+                        ★★★★☆
+                    </div>
+                    <h5>Reza M.</h5>
+                </div>
+
+                <div class="testimonial-slide ">
+                    <img src="https://i.pravatar.cc/100?img=25 " class="rounded-circle mb-3 " alt="Customer ">
+                    <p class="lead ">"My skin feels amazing after using this. 10/10! "</p>
+                    <div class="text-warning mb-2 ">
+                        ★★★★★
+                    </div>
+                    <h5>Linda G.</h5>
+                </div>
+
+                <!-- navigation -->
+
+                <button id="prev" class="btn btn-outline-dark position-absolute start-0 top-50 translate-middle-y">‹</button>
+                <button id="next" class="btn btn-outline-dark position-absolute end-0 top-50 translate-middle-y ">›</button>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- contact -->
+    <section id="contact " class="py-5 bg-light ">
+        <form action="# " class="container py-4 ">
+            <div class="row g-3 p-4 p-md-5 bg-white shadow rounded-4 mx-auto " style="max-width:700px; ">
+                <h2 class="ttr text-center mb-4 border-bottom pb-2 fw-bold ">Get Started</h2>
+
+                <!-- Customer Name -->
+                <div class="col-12 col-md-6 ">
+                    <label for="customerName " class="ttr form-label ">Customer Name</label>
+                    <div class="input-group ">
+                        <span class="input-group-text text-secondary bg-transparent border-end-0 ">
+            <i class="ttr bi bi-person-fill "></i>
+          </span>
+                        <input type="text " class="form-control border-start-0 " id="customerName " placeholder="Enter your name " required />
+                    </div>
+                </div>
+
+                <!-- Phone Number -->
+                <div class="col-12 col-md-6 ">
+                    <label for="customerPhone " class="ttr form-label ">Phone Number</label>
+                    <div class="input-group ">
+                        <span class="input-group-text text-secondary bg-transparent border-end-0 ">
+            <i class="ttr bi bi-telephone-fill "></i>
+          </span>
+                        <input type="tel " class="form-control border-start-0 " id="customerPhone " placeholder="Enter your phone number " required />
+                    </div>
+                </div>
+
+                <!-- Email -->
+                <div class="col-12 col-md-6 ">
+                    <label for="customerEmail " class="ttr form-label ">Email</label>
+                    <div class="input-group ">
+                        <span class="input-group-text text-secondary bg-transparent border-end-0 ">
+            <i class="ttr bi bi-envelope-fill "></i>
+          </span>
+                        <input type="email " class="form-control border-start-0 " id="customerEmail " placeholder="Enter your email " required />
+                    </div>
+                </div>
+
+                <!-- Location -->
+                <div class="col-12 col-md-6 ">
+                    <label for="customerLocation " class="ttr form-label ">Location</label>
+                    <div class="input-group ">
+                        <span class="input-group-text text-secondary bg-transparent border-end-0 ">
+            <i class="ttr bi bi-geo-alt-fill "></i>
+          </span>
+                        <input type="text " class="form-control border-start-0 " id="customerLocation " placeholder="Enter your location " required />
+                    </div>
+                </div>
+
+                <!-- Additional Notes -->
+                <div class="col-12 ">
+                    <label for="orderNotes " class="ttr form-label ">Additional Notes</label>
+                    <div class="input-group ">
+                        <span class="input-group-text text-secondary bg-transparent border-end-0 ">
+            <i class="ttr bi bi-chat-text-fill "></i>
+          </span>
+                        <textarea class="form-control border-start-0 " id="orderNotes " rows="2 " placeholder="Write any special instructions here... "></textarea>
+                    </div>
+                </div>
+
+                <div class="col-12 d-flex justify-content-center mt-5 ">
+                    <button type="submit " class="btn btn-primary px-4 py-2 fw-semibold shadow-sm d-flex align-items-center gap-2 ">
+          <i class="bi bi-truck "></i> Submit Order
+        </button>
+                </div>
+            </div>
+        </form>
+    </section>
+
+
+    <footer class="footer bg-dark text-light py-5 ">
+        <div class="container ">
+            <div class="row gy-5 gy-md-4 ">
+
+                <!-- Logo & About -->
+                <div class="col-md-4 d-flex flex-column align-items-center align-items-md-start text-center text-md-start ">
+                    <h2 class="footer-logo mb-3 " style="font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: 3px; ">
+                        <span style="color:#4a90e2; ">NIVEA</span>Lab
+                    </h2>
+                    <p class="small opacity-75 ">
+                        Crafting excellence in beauty products, trusted by thousands worldwide. Join our community and glow with confidence.
+                    </p>
+                    <div class="d-flex gap-3 mt-3 justify-content-center justify-content-md-start ">
+                        <a href="# " class="social-icon facebook " aria-label="Facebook "><i class="fab fa-facebook-f fa-lg "></i></a>
+                        <a href="# " class="social-icon twitter " aria-label="Twitter "><i class="fab fa-twitter fa-lg "></i></a>
+                        <a href="# " class="social-icon instagram " aria-label="Instagram "><i class="fab fa-instagram fa-lg "></i></a>
+                        <a href="# " class="social-icon linkedin " aria-label="LinkedIn "><i class="fab fa-linkedin-in fa-lg "></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-4 text-center text-md-start ">
+                    <h5 class="mb-4 fw-semibold " style="letter-spacing: 1.5px; ">Quick Links</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-3 align-items-center align-items-md-start ">
+                        <li><a href="#home " class="footer-link ">Home</a></li>
+                        <li><a href="#prodacts " class="footer-link ">Products</a></li>
+                        <li><a href="#blog " class="footer-link ">Blog</a></li>
+                        <li><a href="#testimonials " class="footer-link ">Testimonials</a></li>
+                        <li><a href="#contact " class="footer-link ">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="col-md-4 text-center text-md-start ">
+                    <h5 class="mb-4 fw-semibold " style="letter-spacing: 1.5px; ">Subscribe to our Newsletter</h5>
+                    <form id="newsletterForm " class="d-flex flex-column gap-3 align-items-center align-items-md-stretch " onsubmit="event.preventDefault(); alert( 'Thank you for subscribing!'); ">
+                        <input type="email " class="form-control form-control-lg " placeholder="Enter your email " required />
+                        <button type="submit " class="btn btn-primary btn-lg fw-bold w-100 ">Subscribe</button>
+                    </form>
+                </div>
+
+            </div>
+
+            <hr class="my-5 opacity-25 " />
+
+            <div class="text-center small opacity-50 ">
+                &copy; 2025 NIVEA. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+
+
+    <!-- Login Modal -->
+    <div class="modal fade" id="authModal" tabindex="-1" aria-labelledby="authModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered ">
+            <div class="modal-content rounded-4 shadow ">
+                <div class="modal-header ">
+                    <h5 class="modal-title fw-bold " id="authModalLabel ">Login to NIVEA</h5>
+                    <button type="button " class="btn-close " data-bs-dismiss="modal " aria-label="Close "></button>
+                </div>
+                <div class="modal-body ">
+                    <form onsubmit="event.preventDefault(); alert( 'Login demo'); ">
+                        <!-- Email with icon -->
+                        <div class="mb-3 ">
+                            <label for="email " class="form-label ">Email address</label>
+                            <div class="input-group ">
+                                <span class="input-group-text bg-white text-muted border-end-0 ">
+                <i class="bi bi-envelope-fill "></i>
+              </span>
+                                <input type="email " class="form-control border-start-0 " id="email " placeholder="Enter your email " required />
+                            </div>
+                        </div>
+                        <!-- Password with icon -->
+                        <div class="mb-3 ">
+                            <label for="password " class="form-label ">Password</label>
+                            <div class="input-group ">
+                                <span class="input-group-text bg-white text-muted border-end-0 ">
+                <i class="bi bi-lock-fill "></i>
+              </span>
+                                <input type="password " class="form-control border-start-0 " id="password " placeholder="Enter your password " required />
+                            </div>
+                        </div>
+                        <button type="submit " class="btn btn-outline-primary shadow-sm w-100 ">Login</button>
+                        <div class="text-center mt-3 ">
+                            <small>Don’t have an account?
+              <a href="#" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#signupModal">Sign up</a>
+            </small>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Sign Up Modal -->
+    <div class="modal fade" id="signupModal" tabindex="-1" aria-labelledby="signupModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered ">
+            <div class="modal-content rounded-4 shadow ">
+                <div class="modal-header ">
+                    <h5 class="modal-title fw-bold" id="signupModalLabel">Create Account</h5>
+                    <button type="button " class="btn-close " data-bs-dismiss="modal " aria-label="Close "></button>
+                </div>
+                <div class="modal-body ">
+                    <form onsubmit="event.preventDefault(); alert( 'Sign up demo'); ">
+                        <!-- Full Name -->
+                        <div class="mb-3 ">
+                            <label for="signupName " class="form-label ">Full Name</label>
+                            <div class="input-group ">
+                                <span class="input-group-text bg-white text-muted border-end-0 ">
+                <i class="bi bi-person-fill "></i>
+              </span>
+                                <input type="text " class="form-control border-start-0 " id="signupName " placeholder="Your full name " required />
+                            </div>
+                        </div>
+                        <!-- Email -->
+                        <div class="mb-3 ">
+                            <label for="signupEmail " class="form-label ">Email address</label>
+                            <div class="input-group ">
+                                <span class="input-group-text bg-white text-muted border-end-0 ">
+                <i class="bi bi-envelope-fill "></i>
+              </span>
+                                <input type="email " class="form-control border-start-0 " id="signupEmail " placeholder="Your email " required />
+                            </div>
+                        </div>
+                        <!-- Password -->
+                        <div class="mb-3 ">
+                            <label for="signupPassword " class="form-label ">Password</label>
+                            <div class="input-group ">
+                                <span class="input-group-text bg-white text-muted border-end-0 ">
+                <i class="bi bi-shield-lock-fill "></i>
+              </span>
+                                <input type="password " class="form-control border-start-0 " id="signupPassword " placeholder="Create password " required />
+                            </div>
+                        </div>
+                        <!-- Confirm Password -->
+                        <div class="mb-3 ">
+                            <label for="signupConfirm " class="form-label ">Confirm Password</label>
+                            <div class="input-group ">
+                                <span class="input-group-text bg-white text-muted border-end-0 ">
+                <i class="bi bi-shield-check "></i>
+              </span>
+                                <input type="password " class="form-control border-start-0 " id="signupConfirm " placeholder="Repeat password " required />
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-outline-primary shadow-sm w-100">Sign Up</button>
+                        <div class="text-center mt-3 ">
+                            <small>Already have an account?
+              <a href="#" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#authModal">Login</a>
+            </small>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js "></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js " crossorigin="anonymous "></script>
+    <script src="index.js "></script>
+</body>
+
+</html>
+
+</html>
+
+</html>
